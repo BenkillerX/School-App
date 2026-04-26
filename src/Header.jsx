@@ -24,7 +24,7 @@ const Header = () => {
         </div>
         <div className='right-sect'>
             <button className='login-btn'>Login</button>
-            <div className="menu-icon" onClick={() => setSidebarOpen(true)}>
+            <div className="menu-icon" onClick={() => setSidebarOpen(!sidebarOpen)}>
             <div></div>
             <div></div>
             <div></div>
