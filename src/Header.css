@@ -1,0 +1,259 @@
+:root {
+  --primary-color: #1E3A8A;
+  --secondary-color: #3B82F6;
+  --background-color: #FFFFFF;
+  --text-color: #111827;
+
+  --border-radius: 8px;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background-color: var(--background-color);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== LOGO ===== */
+.Left-section {
+  display: flex;
+  align-items: center;
+}
+
+.Left-section img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--primary-color);
+}
+
+/* ===== NAV ===== */
+.middle-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: var(--secondary-color);
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--primary-color);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* ===== RIGHT SECTION ===== */
+.right-sect {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  padding: 10px 18px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: var(--secondary-color);
+  transform: translateY(-1px);
+}
+
+/* ===== MENU ICON ===== */
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.menu-icon div {
+  width: 26px;
+  height: 3px;
+  background: var(--text-color);
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  header {
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .menu-icon {
+    display: flex;
+  }
+
+  .login-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .Left-section img {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+/* EXTRA SMALL SCREENS */
+@media (max-width: 480px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  .login-btn {
+    display: none; /* optional: cleaner mobile UI */
+  }
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+
+  width: 260px;
+  height: 100vh;
+
+  background: white;
+  box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+
+  padding: 20px;
+  z-index: 2000;
+
+  transform: translateX(100%);
+  transition: 0.3s ease;
+}
+
+/* when open */
+.sidebar.active {
+  transform: translateX(0);
+}
+
+.close-icon {
+  font-size: 28px;
+  cursor: pointer;
+  text-align: right;
+  margin-bottom: 20px;
+  transition: 0.2s;
+}
+
+.close-icon:hover {
+  color: #1E3A8A;
+}
+/* LIST */
+.sidebar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0;
+  margin: 0;
+}
+
+/* LINKS */
+.sidebar ul li a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 500;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  color: #3B82F6;
+  padding-left: 5px;
+}
+
+/* LOGIN BUTTON */
+.sidebar button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1E3A8A;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #3B82F6;
+}
+
+/* OPTIONAL: smooth appearance */
+.sidebar {
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: calc(100% - 260px); /* leaves space for sidebar */
+  height: 100vh;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  /* blur effect */
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  z-index: 1500;
+}
