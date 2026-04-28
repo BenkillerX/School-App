@@ -8,6 +8,7 @@ const Header = () => {
       <header>
         <div className='Left-section'>
             <img src="/logo.png" alt="Logo" />
+            <h2>GreenHills</h2>
         </div>
         <div className='middle-section'>
           <nav>

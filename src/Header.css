@@ -34,6 +34,9 @@ header {
   border: 2px solid var(--primary-color);
 }
 
+.Left-section h2{
+  display: none;
+}
 /* ===== NAV ===== */
 .middle-section {
   flex: 1;
@@ -52,7 +55,7 @@ header {
   text-decoration: none;
   color: var(--text-color);
   font-weight: 500;
-  font-size: 15px;
+  font-size: 20px;
   position: relative;
   transition: 0.3s ease;
 }
@@ -94,6 +97,7 @@ header {
   cursor: pointer;
   font-weight: 500;
   transition: 0.3s ease;
+  font-size: 20px;
 }
 
 .login-btn:hover {
@@ -126,7 +130,12 @@ header {
   .nav-links {
     display: none;
   }
-
+  .Left-section h2 {
+    padding-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    display: block;
+  }
   .menu-icon {
     display: flex;
   }
@@ -147,7 +156,10 @@ header {
   header {
     padding: 10px 15px;
   }
-
+  .Left-section h2{
+    padding-left: 8px;
+    font-size: 20px;
+  }
   .login-btn {
     display: none; /* optional: cleaner mobile UI */
   }
@@ -228,10 +240,6 @@ header {
   background-color: #3B82F6;
 }
 
-/* OPTIONAL: smooth appearance */
-.sidebar {
-  animation: slideIn 0.3s ease;
-}
 
 @keyframes slideIn {
   from {

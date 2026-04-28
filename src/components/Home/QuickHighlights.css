@@ -1,0 +1,112 @@
+.quick-highlights {
+  padding: 70px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.qh-title {
+  font-size: 2.5rem;
+  color: #1E3A8A;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+/* GRID */
+.qh-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CARD */
+.qh-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden; /* important for image */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  text-align: left;
+  height: 450px;
+}
+
+/* IMAGE */
+.qh-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* CONTENT AREA */
+.qh-card h3,
+.qh-card p {
+  padding: 0 20px;
+}
+
+.qh-card h3 {
+  font-size: 1.5rem;
+  color: #111827;
+  margin: 15px 0 8px;
+}
+
+.qh-card p {
+  font-size: 1.2rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* HOVER EFFECT */
+.qh-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* IMAGE HOVER ZOOM */
+.qh-card:hover img {
+  transform: scale(1.05);
+  transition: 0.4s ease;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .qh-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .qh-card {
+    height: 420px;
+  }
+  .qh-card img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .qh-container {
+    grid-template-columns: 1fr;
+  }
+  .qh-card {
+    height: 400px;
+  }
+  .qh-card img {
+    height: 270px;
+  }
+} 
+@media (max-width: 500px) {
+  .qh-title{
+    font-size: 1.8rem;
+  }
+  .qh-container {
+    grid-template-columns: 1fr;
+  }
+  .qh-card h3{
+    font-size: 1.3rem;
+  }
+  .qh-card p{
+    font-size: 1rem;
+  }
+
+} 
