@@ -2,7 +2,9 @@ import AboutPreview from './AboutPreview'
 import AcademicsOverview from './AcademicsOverview'
 import GalleryPreview from './GalleryPreview'
 import Hero from './Hero'
+import Latest from './Latest'
 import QuickHighlights from './QuickHeadlights'
+import WhyUs from './WhyUs'
 
 const Home = () => {
   return (
@@ -12,6 +14,8 @@ const Home = () => {
       <AboutPreview/>
       <AcademicsOverview/>
       <GalleryPreview/>
+      <Latest/>
+      <WhyUs/>
     </div>
   )
 }

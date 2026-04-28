@@ -1,13 +1,13 @@
 .academics-overview {
   padding: 80px 20px;
-  background: whitesmoke;
+  background: #1E3A8A;
   text-align: center;
 }
 
 /* HEADING */
 .academics-preview-heading {
   font-size: 2.2rem;
-  color: #1E3A8A;
+  color: whitesmoke;
   margin-bottom: 50px;
   font-weight: 700;
 }
@@ -55,7 +55,7 @@
 
 /* TOP BORDER COLORS */
 .science {
-  border-top: 4px solid #1E3A8A;
+  border-top: 4px solid #2359f0;
 }
 
 .arts {

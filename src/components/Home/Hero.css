@@ -35,7 +35,7 @@
 
 .hero-header {
   color: white;
-  font-size: 5rem;
+  font-size: 3rem;
   font-weight: 700;
   max-width: 800px;
   line-height: 1.2;
@@ -45,7 +45,7 @@
 
 .hero-text {
   color: rgba(255, 255, 255, 0.9);
-  font-size: 2rem;
+  font-size: 1.5rem;
   max-width: 600px;
   margin: 0 auto 30px;
   line-height: 1.6;
