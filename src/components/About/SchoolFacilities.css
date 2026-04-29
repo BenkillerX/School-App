@@ -1,0 +1,85 @@
+.facilities-section {
+  padding: 30px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+/* TITLE */
+.fac-title {
+  font-size: 2rem;
+  color: #1E3A8A;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.fac-subtext {
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 0.95rem;
+}
+
+/* GRID */
+.fac-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CARD */
+.fac-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  text-align: left;
+}
+
+/* IMAGE */
+.fac-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* TEXT */
+.fac-card h3 {
+  font-size: 1.1rem;
+  margin: 15px;
+  color: #111827;
+}
+
+.fac-card p {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin: 0 15px 20px;
+  line-height: 1.5;
+}
+
+/* HOVER */
+.fac-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* tablet */
+@media (max-width: 900px) {
+  .fac-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* mobile */
+@media (max-width: 500px) {
+  .fac-container {
+    grid-template-columns: 1fr;
+  }
+
+  .fac-title {
+    font-size: 1.6rem;
+  }
+}

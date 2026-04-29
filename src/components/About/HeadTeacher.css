@@ -1,0 +1,86 @@
+.headteacher-section {
+  padding: 30px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* TITLE */
+.ht-title {
+  font-size: 2rem;
+  color: #1E3A8A;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+/* CONTAINER */
+.ht-container {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 40px;
+  align-items: center;
+
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* IMAGE */
+.ht-image img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* TEXT */
+.ht-text {
+  text-align: left;
+}
+
+.ht-message {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* NAME */
+.ht-name {
+  font-size: 1.2rem;
+  color: #111827;
+  font-weight: 600;
+}
+
+.ht-role {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* tablet */
+@media (max-width: 900px) {
+  .ht-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .ht-text {
+    text-align: center;
+  }
+
+  .ht-image img {
+    height: 280px;
+  }
+}
+
+/* mobile */
+@media (max-width: 500px) {
+  .ht-title {
+    font-size: 1.6rem;
+  }
+
+  .ht-message {
+    font-size: 0.95rem;
+  }
+}
