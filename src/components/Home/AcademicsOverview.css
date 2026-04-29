@@ -69,8 +69,8 @@
 /* BUTTON */
 .view-btn {
   padding: 12px 26px;
-  background: #1E3A8A;
-  color: white;
+  background: white;
+  color: #1E3A8A;
   border: none;
   border-radius: 6px;
   font-size: 25px;

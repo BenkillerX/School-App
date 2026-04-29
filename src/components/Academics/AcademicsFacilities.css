@@ -1,0 +1,73 @@
+.academics-facilities-section {
+  padding: 30px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+/* TITLE */
+.academics-fac-title {
+  font-size: 2rem;
+  color: #1E3A8A;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.academics-fac-subtext {
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 0.95rem;
+}
+
+/* GRID */
+.academics-fac-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* CARD */
+.academics-fac-card {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+/* TEXT */
+.academics-fac-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.academics-fac-card p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* HOVER */
+.academics-fac-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* tablet */
+@media (max-width: 900px) {
+  .academics-fac-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* mobile */
+@media (max-width: 500px) {
+  .academics-fac-title {
+    font-size: 1.6rem;
+  }
+}

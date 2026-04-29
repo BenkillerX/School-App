@@ -1,0 +1,55 @@
+.academics-core-values {
+  padding: 30px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.academics-cv-title {
+  font-size: 2rem;
+  color: #1E3A8A;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.academics-cv-subtext {
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 0.95rem;
+}
+
+.academics-cv-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.academics-cv-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.academics-cv-card:hover {
+  transform: translateY(-5px);
+}
+
+.academics-cv-card h3 {
+  margin-bottom: 10px;
+}
+
+.academics-cv-card p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .academics-cv-container {
+    grid-template-columns: 1fr;
+  }
+}
