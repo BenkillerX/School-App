@@ -1,4 +1,4 @@
-.hero-section {
+.home-hero-section {
   position: relative;
   height: 100vh;
   width: 100%;
@@ -14,26 +14,28 @@
   flex-direction: column;
   text-align: center;
   padding: 0 20px;
+  z-index: 0;
 }
 
 /* overlay */
-.hero-section::before {
+.home-hero-section::before {
   content: "";
   position: absolute;
   inset: 0;
   background: rgba(0, 0, 0, 0.55);
-  z-index: 1;
+  z-index: 0;
 }
 
 /* content wrapper (important for spacing) */
-.hero-content{
+.home-hero-content{
   position: relative;
   z-index: 2;
+  color: white;
 }
 
 /* ===== TYPOGRAPHY ===== */
 
-.hero-header {
+.home-hero-header {
   color: white !important;
   font-size: 3rem;
   font-weight: 700;
@@ -43,7 +45,7 @@
 
 }
 
-.hero-text {
+.home-hero-text {
   color: rgba(255, 255, 255, 0.9) !important;
   font-size: 1.5rem;
   max-width: 600px;
@@ -53,7 +55,7 @@
 
 /* ===== BUTTONS ===== */
 
-.hero-section button {
+.home-hero-section button {
   padding: 12px 24px;
   margin: 5px;
   border-radius: 6px;
@@ -65,24 +67,24 @@
 }
 
 /* primary button */
-.hero-section button:first-of-type {
+.home-hero-section button:first-of-type {
   background-color: #1E3A8A;
   color: white;
 }
 
-.hero-section button:first-of-type:hover {
+.home-hero-section button:first-of-type:hover {
   background-color: #3B82F6;
   transform: translateY(-2px);
 }
 
 /* secondary button */
-.hero-section button:last-of-type {
+.home-hero-section button:last-of-type {
   background-color: transparent;
   border: 1px solid white;
   color: white;
 }
 
-.hero-section button:last-of-type:hover {
+.home-hero-section button:last-of-type:hover {
   background-color: white;
   color: #1E3A8A;
 }
@@ -90,34 +92,34 @@
 /* ===== RESPONSIVE ===== */
 
 @media (max-width: 768px) {
-  .hero-header {
+  .home-hero-header {
     font-size: 2.2rem;
   }
 
-  .hero-text {
+  .home-hero-text {
     font-size: 1rem;
   }
 
-  .hero-section {
+  .home-hero-section {
     height: 100vh;
     padding: 0 15px;
   }
 }
 
 @media (max-width: 480px) {
-  .hero-header {
+  .home-hero-header {
     font-size: 1.8rem;
   }
 
-  .hero-text {
+  .home-hero-text {
     font-size: 0.95rem;
   }
 
-  .hero-section {
+  .home-hero-section {
     height: 89vh;
     padding: 0 10px;
   }
-  .hero-section button {
+  .home-hero-section button {
     font-size: 18px;
     padding: 10px 18px;
   }
