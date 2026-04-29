@@ -1,0 +1,88 @@
+.admission-form-section {
+  padding: 40px 20px;
+  background: #f9fafb;
+}
+
+.admission-section-header h2 {
+  font-size: 2rem;
+  color: #1E3A8A;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.admission-section-header p {
+  color: #6b7280;
+  margin-bottom: 35px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.admission-form {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  gap: 20px;
+}
+
+.admission-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.admission-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #111827;
+  gap: 10px;
+}
+
+.admission-form input,
+.admission-form select,
+.admission-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #111827;
+}
+
+.admission-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.admission-message-label {
+  margin-top: 10px;
+}
+
+.admission-submit-btn {
+  width: fit-content;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 8px;
+  background: #1E3A8A;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admission-submit-btn:hover {
+  background: #3B82F6;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .admission-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .admission-submit-btn {
+    width: 100%;
+  }
+}

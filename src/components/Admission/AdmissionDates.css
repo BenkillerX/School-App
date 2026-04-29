@@ -1,0 +1,53 @@
+.admission-dates {
+  padding: 40px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.admission-section-header h2 {
+  font-size: 2rem;
+  color: #1E3A8A;
+  margin-bottom: 10px;
+}
+
+.admission-section-header p {
+  color: #6b7280;
+  margin-bottom: 35px;
+  font-size: 0.95rem;
+}
+
+.admission-date-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.admission-date-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+}
+
+.admission-date-card span {
+  display: inline-flex;
+  font-size: 2rem;
+  margin-bottom: 18px;
+}
+
+.admission-date-card h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.admission-date-card p {
+  color: #6b7280;
+}
+
+@media (max-width: 900px) {
+  .admission-date-grid {
+    grid-template-columns: 1fr;
+  }
+}

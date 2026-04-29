@@ -1,0 +1,51 @@
+.admission-intro {
+  padding: 40px 20px;
+  background: #ffffff;
+}
+
+.admission-intro-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.admission-intro-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+}
+
+.admission-intro-text h2 {
+  font-size: 2rem;
+  color: #1E3A8A;
+  margin-bottom: 20px;
+}
+
+.admission-intro-text p {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+@media (max-width: 900px) {
+  .admission-intro-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .admission-intro-image img {
+    height: 320px;
+  }
+}
+
+@media (max-width: 500px) {
+  .admission-intro-text h2 {
+    font-size: 1.7rem;
+  }
+}

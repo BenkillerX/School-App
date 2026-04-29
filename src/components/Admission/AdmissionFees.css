@@ -1,0 +1,68 @@
+.admission-fees {
+  padding: 40px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.admission-fees-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.admission-fees h2 {
+  font-size: 2rem;
+  color: #1E3A8A;
+  margin-bottom: 20px;
+}
+
+.admission-fees p {
+  color: #374151;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  font-size: 1rem;
+}
+
+.admission-fees ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 30px;
+  max-width: 520px;
+  text-align: left;
+}
+
+.admission-fees li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 15px;
+  color: #374151;
+}
+
+.admission-fees li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #1E3A8A;
+}
+
+.admission-fees button {
+  padding: 14px 34px;
+  border: none;
+  border-radius: 8px;
+  background: #1E3A8A;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.admission-fees button:hover {
+  background: #3B82F6;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+  .admission-fees h2 {
+    font-size: 1.7rem;
+  }
+}

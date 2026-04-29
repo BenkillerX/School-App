@@ -1,0 +1,86 @@
+.admission-hero {
+  padding: 40px 20px;
+  background: #f9fafb;
+}
+
+.admission-hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.admission-label {
+  color: #1E3A8A;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.admission-hero-text h1 {
+  font-size: 3rem;
+  color: #111827;
+  margin-bottom: 20px;
+  line-height: 1.05;
+}
+
+.admission-hero-text p {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  max-width: 560px;
+}
+
+.admission-hero-btn {
+  padding: 14px 32px;
+  border: none;
+  border-radius: 8px;
+  background: #1E3A8A;
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.admission-hero-btn:hover {
+  background: #3B82F6;
+  transform: translateY(-2px);
+}
+
+.admission-hero-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+}
+
+@media (max-width: 900px) {
+  .admission-hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .admission-hero-text {
+    margin: auto;
+  }
+
+  .admission-hero-image img {
+    height: 320px;
+  }
+}
+
+@media (max-width: 500px) {
+  .admission-hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .admission-hero-btn {
+    width: 90%;
+  }
+}
