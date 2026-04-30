@@ -1,6 +1,7 @@
-import { Link } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 import './Header.css'
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 const Header = () => {
     const [sidebarOpen, setSidebarOpen] = useState(false);
   return (
@@ -13,13 +14,13 @@ const Header = () => {
         <div className='middle-section'>
           <nav>
             <ul className='nav-links'>
-              <li><Link to="/">Home</Link></li>
-              <li><Link to="/about">About</Link></li>
-              <li><Link to="/academics">Academics</Link></li>
-              <li><Link to="/admission">Admission</Link></li>
-              <li><Link to="/gallery">Gallery</Link></li>
-              <li><Link to="/news">News</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
+              <li><NavLink to="/" className={({ isActive }) => isActive ? 'active' : ''}>Home</NavLink></li>
+              <li><NavLink to="/about" className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
+              <li><NavLink to="/academics" className={({ isActive }) => isActive ? 'active' : ''}>Academics</NavLink></li>
+              <li><NavLink to="/admission" className={({ isActive }) => isActive ? 'active' : ''}>Admission</NavLink></li>
+              <li><NavLink to="/gallery" className={({ isActive }) => isActive ? 'active' : ''}>Gallery</NavLink></li>
+              <li><NavLink to="/news" className={({ isActive }) => isActive ? 'active' : ''}>News</NavLink></li>
+              <li><NavLink to="/contact" className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
             </ul>
           </nav>
         </div>
@@ -40,13 +41,13 @@ const Header = () => {
   </div>
 
   <ul>
-    <li><Link to="/" onClick={() => setSidebarOpen(false)}>Home</Link></li>
-    <li><Link to="/about" onClick={() => setSidebarOpen(false)}>About</Link></li>
-    <li><Link to="/academics" onClick={() => setSidebarOpen(false)}>Academics</Link></li>
-    <li><Link to="/admission" onClick={() => setSidebarOpen(false)}>Admission</Link></li>
-    <li><Link to="/gallery" onClick={() => setSidebarOpen(false)}>Gallery</Link></li>
-    <li><Link to="/news" onClick={() => setSidebarOpen(false)}>News</Link></li>
-    <li><Link to="/contact" onClick={() => setSidebarOpen(false)}>Contact</Link></li>
+    <li><NavLink to="/" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>Home</NavLink></li>
+    <li><NavLink to="/about" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>About</NavLink></li>
+    <li><NavLink to="/academics" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>Academics</NavLink></li>
+    <li><NavLink to="/admission" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>Admission</NavLink></li>
+    <li><NavLink to="/gallery" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>Gallery</NavLink></li>
+    <li><NavLink to="/news" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>News</NavLink></li>
+    <li><NavLink to="/contact" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
     <li><Link to="/login" onClick={() => setSidebarOpen(false)}><button>Login</button></Link></li>
   </ul>
 </div>

@@ -1,0 +1,22 @@
+.news-intro {
+  padding: 40px 20px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.news-intro-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.news-intro p {
+  font-size: 1.1rem;
+  color: #374151;
+  line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+  .news-intro p {
+    font-size: 1rem;
+  }
+}

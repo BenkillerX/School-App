@@ -13,7 +13,7 @@ const GalleryHero = () => {
           </p>
         </div>
         <div className="gallery-hero-image">
-          <img src="/school-entrance.jpg" alt="School entrance" />
+          <img src="/school-entrancne.jpg" alt="School entrance" />
         </div>
       </div>
     </section>

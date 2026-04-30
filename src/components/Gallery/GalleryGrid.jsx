@@ -6,23 +6,19 @@ const GalleryGrid = ({ activeFilter }) => {
   const [visibleImages, setVisibleImages] = useState(9)
 
   const images = [
-    { id: 1, src: '/classroom1.jpg', alt: 'Classroom activity', category: 'Classes', caption: 'Students engaged in group learning' },
-    { id: 2, src: '/sports-field.jpg', alt: 'Sports field', category: 'Sports', caption: 'Students playing soccer' },
-    { id: 3, src: '/school-event.jpg', alt: 'School event', category: 'Events', caption: 'Annual school fair celebration' },
-    { id: 4, src: '/science-lab.jpg', alt: 'Science lab', category: 'Facilities', caption: 'Modern science laboratory' },
-    { id: 5, src: '/library.jpg', alt: 'Library', category: 'Facilities', caption: 'Well-stocked school library' },
-    { id: 6, src: '/graduation.jpg', alt: 'Graduation ceremony', category: 'Events', caption: 'Proud graduates receiving certificates' },
-    { id: 7, src: '/art-class.jpg', alt: 'Art class', category: 'Classes', caption: 'Creative art and craft session' },
-    { id: 8, src: '/basketball.jpg', alt: 'Basketball game', category: 'Sports', caption: 'Inter-house basketball tournament' },
-    { id: 9, src: '/assembly.jpg', alt: 'School assembly', category: 'Events', caption: 'Morning assembly and announcements' },
-    { id: 10, src: '/computer-lab.jpg', alt: 'Computer lab', category: 'Facilities', caption: 'State-of-the-art computer facilities' },
-    { id: 11, src: '/music-class.jpg', alt: 'Music class', category: 'Classes', caption: 'Music and performing arts' },
-    { id: 12, src: '/swimming.jpg', alt: 'Swimming pool', category: 'Sports', caption: 'Swimming lessons and activities' }
+    { id: 1, src: '/classroom.jpg', alt: 'Classroom activity', category: 'Classes', caption: 'Students engaged in group learning' },
+    { id: 2, src: '/track.jpg', alt: 'Sports field', category: 'Sports', caption: 'Students playing soccer' },
+    { id: 3, src: '/Events.jpg', alt: 'School event', category: 'Events', caption: 'Annual school fair celebration' },
+    { id: 4, src: '/ChemistryLab.jpg', alt: 'Science lab', category: 'Facilities', caption: 'Modern science laboratory' },
+    { id: 5, src: '/libiary.jpg', alt: 'Library', category: 'Facilities', caption: 'Well-stocked school library' },
+    { id: 6, src: '/exam-success.jpg', alt: 'Graduation ceremony', category: 'Events', caption: 'Proud graduates receiving certificates' },
+    { id: 7, src: '/Art.jpg', alt: 'Art class', category: 'Classes', caption: 'Creative art and craft session' },
+    { id: 8, src: '/Basketball.jpg', alt: 'Basketball game', category: 'Sports', caption: 'Inter-house basketball tournament' },
+    { id: 9, src: '/Assembly.jpg', alt: 'School assembly', category: 'Events', caption: 'Morning assembly and announcements' },
+    { id: 10, src: '/ICT.jpg', alt: 'Computer lab', category: 'Facilities', caption: 'State-of-the-art computer facilities' },
   ]
 
-  const filteredImages = activeFilter === 'All'
-    ? images
-    : images.filter(img => img.category === activeFilter)
+  const filteredImages = activeFilter === 'All' ? images : images.filter(img => img.category === activeFilter)
 
   const displayedImages = filteredImages.slice(0, visibleImages)
 
@@ -32,10 +28,6 @@ const GalleryGrid = ({ activeFilter }) => {
 
   const handleCloseModal = () => {
     setSelectedImage(null)
-  }
-
-  const handleLoadMore = () => {
-    setVisibleImages(prev => prev + 9)
   }
 
   return (
@@ -54,14 +46,6 @@ const GalleryGrid = ({ activeFilter }) => {
           </div>
         ))}
       </div>
-
-      {displayedImages.length < filteredImages.length && (
-        <div className="gallery-load-more">
-          <button onClick={handleLoadMore} className="load-more-btn">
-            Load More Images
-          </button>
-        </div>
-      )}
 
       {selectedImage && (
         <div className="gallery-modal" onClick={handleCloseModal}>

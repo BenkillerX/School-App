@@ -1,0 +1,59 @@
+.contact-cta {
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #1E3A8A, #3B82F6);
+  color: white;
+  text-align: center;
+}
+
+.contact-cta-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.contact-cta h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.contact-cta p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+.contact-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.contact-cta button {
+  padding: 14px 30px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-cta button.primary {
+  background: white;
+  color: #1E3A8A;
+}
+
+.contact-cta button:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+  .contact-cta h2 {
+    font-size: 1.8rem;
+  }
+
+  .contact-cta button {
+    width: 100%;
+  }
+}

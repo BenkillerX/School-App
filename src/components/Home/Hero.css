@@ -71,7 +71,14 @@
   background-color: #1E3A8A;
   color: white;
 }
-
+.contact-link {
+  color: inherit;
+  text-decoration: none;
+}
+.admission-link {
+  color: inherit;
+  text-decoration: none;
+}
 .home-hero-section button:first-of-type:hover {
   background-color: #3B82F6;
   transform: translateY(-2px);

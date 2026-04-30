@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './Hero.css'
 const Hero = () => {
   return (
@@ -9,8 +10,19 @@ const Hero = () => {
       environment for our students to thrive and succeed.
     </p>
     <div className="hero-buttons">
-      <button>Apply Now</button>
-      <button>Contact Us</button>
+
+        <button>
+          <Link to="/admission" className="admission-link">
+          Apply Now
+          </Link>
+        </button>
+    
+      
+        <button>
+          <Link to="/contact" className="contact-link">
+          Contact Us
+          </Link>
+        </button>
     </div>
   </div>
 </div>

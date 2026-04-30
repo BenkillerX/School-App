@@ -80,6 +80,19 @@ header {
   width: 100%;
 }
 
+.nav-links a.active {
+  color: var(--primary-color);
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.sidebar ul li a.active {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
 /* ===== RIGHT SECTION ===== */
 .right-sect {
   display: flex;
