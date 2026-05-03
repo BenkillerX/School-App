@@ -25,7 +25,12 @@ const Header = () => {
           </nav>
         </div>
         <div className='right-sect'>
-            <button className='login-btn'>Login</button>
+              <Link to="/login">
+                <button className='login-btn'>Login</button>  
+              </Link>
+            <Link to="/signup">
+              <button className='login-btn'>SignUp</button>
+            </Link>
             <div className="menu-icon" onClick={() => setSidebarOpen(!sidebarOpen)}>
             <div></div>
             <div></div>
@@ -49,6 +54,7 @@ const Header = () => {
     <li><NavLink to="/news" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>News</NavLink></li>
     <li><NavLink to="/contact" onClick={() => setSidebarOpen(false)} className={({ isActive }) => isActive ? 'active' : ''}>Contact</NavLink></li>
     <li><Link to="/login" onClick={() => setSidebarOpen(false)}><button>Login</button></Link></li>
+    <li><Link to="/signup" onClick={() => setSidebarOpen(false)}><button>SignUp</button></Link></li>
   </ul>
 </div>
       </header>
